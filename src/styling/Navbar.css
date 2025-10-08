@@ -1,0 +1,61 @@
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 2rem;
+    background-color: #060809;
+    /* border: 1px solid red; */
+    color: #ECF1F0;
+
+}
+
+.left-side {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+.left-side a,
+.right-side a {
+    text-decoration: none;
+    all: unset;
+    cursor: pointer;
+    /* border: 1px solid red; */
+    padding: .4em .7em;
+    font-weight: 600;
+    font-style: semi-bold;
+    font-size: 16px;
+    color: #ECF1F0;
+}
+
+.left-side a {
+    border-bottom: 4px solid transparent;
+    /* keeps layout stable */
+    transition: border-color 0.3s ease, color 0.3s ease;
+}
+
+.left-side a.active {
+    border-bottom: 4px solid #25A75C;
+}
+
+.right-side {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+}
+
+.navbar button {
+    background: linear-gradient(150.58deg, rgba(92, 178, 58, 0.8) 0%, rgba(4, 128, 2, 0.8) 100%);
+    color: white;
+    border: none;
+    padding: 13px 24px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+}
+
+.right-side span {
+    transform: scaleY(2);
+}
