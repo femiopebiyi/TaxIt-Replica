@@ -28,6 +28,8 @@ function IndividualLanding() {
                 {/* Decorative circles */}
                 <div className="decor decor1"></div>
                 <div className="decor decor2"></div>
+                <div className="decor decor3"></div>
+                <div className="decor decor4"></div>
             </div>
         </div>
     );

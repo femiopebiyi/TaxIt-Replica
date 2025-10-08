@@ -1,0 +1,93 @@
+.payment-section {
+    background-color: white;
+    padding: 3em 0;
+}
+
+.payment-section h2 {
+
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 3rem;
+    line-height: 44px;
+    font-feature-settings: 'salt' on, 'liga' off;
+
+    color: #4F4F4F;
+    text-align: center;
+    margin-top: 1em;
+
+
+}
+
+.payment-section #text {
+
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 160%;
+    text-align: center;
+    font-feature-settings: 'salt' on, 'liga' off;
+
+    color: #4F4F4F;
+    margin-top: 1em;
+
+}
+
+.perks {
+    display: flex;
+    /* border: 1px solid blue; */
+    width: 94%;
+    margin: 3em auto 0 auto;
+    justify-content: space-between;
+}
+
+.perk {
+    height: 388px;
+    border: 1px solid #5CB23A45;
+    border-radius: 8px;
+    padding: 1.2em 1.5em;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 15px;
+    width: 32%;
+
+}
+
+.perk img {
+    width: 80px;
+    height: 80px;
+}
+
+.perk h3 {
+    /* User Friendly */
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 500;
+    font-size: 22px;
+    line-height: 33px;
+    /* identical to box height */
+    font-feature-settings: 'salt' on, 'liga' off;
+
+    color: rgba(15, 9, 25, 0.8);
+
+
+}
+
+.perk p {
+
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 29px;
+    /* or 161% */
+    letter-spacing: 0.02em;
+    font-feature-settings: 'salt' on, 'liga' off;
+
+    color: #555555;
+
+
+}

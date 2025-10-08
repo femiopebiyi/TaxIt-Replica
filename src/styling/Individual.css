@@ -77,7 +77,7 @@
 
     width: 284px;
     height: 285px;
-
+    z-index: 10;
 }
 
 .circle2 {
@@ -88,7 +88,7 @@
     /* Ellipse 3 */
 
 
-
+    z-index: 10;
 
     width: 456px;
     height: 456px;
@@ -108,7 +108,7 @@
     width: 285px;
     height: 286px;
 
-
+    z-index: 10;
 
 
 
@@ -122,17 +122,67 @@
 }
 
 .decor1 {
-    top: 10px;
-    right: 80px;
-    width: 40px;
-    height: 40px;
-    background: #00c853;
+    top: 60px;
+    right: 350px;
+
+    /* Ellipse 1 */
+
+    width: 95.32px;
+    height: 95.32px;
+
+    background: rgba(255, 199, 39, 0.3);
+    backdrop-filter: blur(34px);
+    /* Note: backdrop-filter has minimal browser support */
+    transform: rotate(60deg);
+    z-index: 12;
+
 }
 
 .decor2 {
-    bottom: 60px;
-    left: 20px;
-    width: 50px;
-    height: 50px;
-    border: 2px solid #00c853;
+    bottom: 20px;
+    left: 230px;
+
+
+    /* Ellipse 2 */
+
+    width: 144.63px;
+    height: 144.79px;
+    border: 5px solid #5CB23A;
+    transform: rotate(60deg);
+    z-index: 12;
+
+}
+
+.decor3 {
+    top: 300px;
+    left: -240px;
+    /* Ellipse 1 */
+
+    width: 185.93px;
+    height: 185.93px;
+
+
+    background: rgba(37, 167, 92, 0.39);
+    backdrop-filter: blur(34px);
+    /* Note: backdrop-filter has minimal browser support */
+    transform: rotate(60deg);
+
+
+}
+
+.decor4 {
+    top: 300px;
+    left: -249px;
+
+    /* Ellipse 2 */
+
+
+
+    width: 208.89px;
+    height: 209.14px;
+
+    border: 1px solid #5CB23A;
+    transform: rotate(60deg);
+
+
 }
