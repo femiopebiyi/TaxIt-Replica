@@ -1,0 +1,84 @@
+.businesses {
+
+    background-color: #060809;
+}
+
+.business-landing {
+
+    /* border: 1px solid red; */
+
+
+    height: calc(100dvh - 100px);
+    padding: 0 5rem;
+    margin-bottom: 4.5rem;
+    color: #fff;
+    /* background-color: #060809; */
+    background-color: #060809;
+}
+
+.business-landing h1 {
+    font-size: 2.8rem;
+    font-weight: 600;
+    line-height: 64px;
+    margin-top: 3em;
+    text-align: center;
+
+
+}
+
+.business-landing p {
+    font-size: 1.12rem;
+    line-height: 160%;
+    font-weight: 400;
+    margin-top: 1.2em;
+}
+
+.business-landing button {
+    background: linear-gradient(150.58deg, rgba(92, 178, 58, 0.8) 0%, rgba(4, 128, 2, 0.8) 100%);
+    color: white;
+    border: none;
+    padding: 13px 24px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 16px;
+    transition: background-color 0.3s ease;
+    margin-top: 1.5em;
+}
+
+.top-part {
+    margin: 0em auto 0 auto;
+    /* border: 1px solid red; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+
+
+.bottom-part {
+    margin: 4em auto 0 auto;
+    /* border: 1px solid red; */
+    display: flex;
+    justify-content: center;
+
+}
+
+.businesses .pay-bills-section::before {
+    z-index: 1;
+    background: rgba(37, 167, 92, 0.39);
+    bottom: -20%;
+}
+
+.businesses .pay-bills-section::after {
+    bottom: -20%;
+}
+
+.businesses .payment-section h2 {
+    margin-top: 10em;
+}
+
+
+.businesses .sendfundssection .send-con {
+    margin-top: 11em;
+}

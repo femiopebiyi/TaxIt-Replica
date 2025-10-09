@@ -1,0 +1,72 @@
+.sendfundssection {
+    background-color: white;
+    /* border: 1px solid blue; */
+    padding: 2em 0;
+}
+
+.send-con {
+    width: 90%;
+    margin: 0 auto;
+    height: 522px;
+    border-radius: 8px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 1px;
+    padding-left: 4em;
+    background:
+        url("../assets/icons/sendbackground.png"),
+        linear-gradient(150.58deg, rgba(92, 178, 58, 0.8) 0%, rgba(4, 128, 2, 0.8) 100%);
+    background-size: cover;
+    /* make the image fill the div */
+    background-position: center;
+    background-repeat: no-repeat;
+
+
+}
+
+.send-con h3 {
+    /* Send funds Remit taxes Buy utilities */
+
+
+
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 36px;
+    line-height: 150%;
+    /* or 54px */
+
+    color: rgba(255, 255, 255, 0.9);
+
+
+}
+
+.send-con button {
+    /* Button */
+
+    /* Auto layout */
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    padding: 13px 24px;
+    gap: 10px;
+
+
+    width: 190px;
+    height: 50px;
+
+
+    /* Grey/White */
+    background: #FFFFFF;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    color: #25A75C;
+    font-family: "Poppins";
+    font-weight: 600;
+    margin-top: 2em;
+
+}

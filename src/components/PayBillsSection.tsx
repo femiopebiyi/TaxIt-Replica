@@ -1,15 +1,18 @@
 import "../styling/paybillssection.css";
-import righpanelimg from "../assets/icons/bills-right-panel.png";
+import defaultRightPanelImg from "../assets/icons/bills-right-panel.png";
 import { useState, useRef, useEffect } from "react";
 
-const services = [
-    { title: "Pay Bills", text: "Paying your bills has never been so easy." },
-    { title: "Buy Airtime & Data", text: "Never get caught with low airtime and data again!" },
-    { title: "Money Transfer", text: "Transferring money is now hassle-free." },
-    { title: "Pay Toll Fee", text: "Never worry about getting a toll ticket again." },
-];
+interface Service {
+    title: string;
+    text: string;
+}
 
-function PayBillsSection() {
+interface PayBillsSectionProps {
+    services: Service[];
+    image?: string; // ✅ can pass a different right panel image
+}
+
+function PayBillsSection({ services, image }: PayBillsSectionProps) {
     const [activeIndex, setActiveIndex] = useState<number>(0);
     const [indicatorPos, setIndicatorPos] = useState({ top: 0, height: 0 });
     const itemsRef = useRef<(HTMLDivElement | null)[]>([]);
@@ -42,7 +45,7 @@ function PayBillsSection() {
                     <div
                         key={index}
                         ref={(el) => {
-                            itemsRef.current[index] = el; // ✅ assign only — no return
+                            itemsRef.current[index] = el; // ✅ properly typed
                         }}
                         className={`item ${activeIndex === index ? "active" : ""}`}
                         onClick={() => setActiveIndex(index)}
@@ -55,7 +58,10 @@ function PayBillsSection() {
 
             <div className="rightpanel">
                 <div className="image-wrapper">
-                    <img src={righpanelimg} alt="Right Panel" />
+                    <img
+                        src={image ?? defaultRightPanelImg} // ✅ fallback image
+                        alt="Right Panel"
+                    />
                     <div className="circle filled"></div>
                     <div className="circle outline"></div>
                 </div>
