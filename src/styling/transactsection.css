@@ -1,0 +1,75 @@
+.transact-section {
+    border: 1px solid blue;
+    background-color: white;
+    display: flex;
+
+    padding: 0 2em 3em 4em;
+    align-items: center;
+    gap: 30px;
+
+}
+
+.left-panel {
+    background-color: #F1F1F1;
+    padding: 4em 5em 0 5em;
+    border-radius: 8px;
+}
+
+.right-panel h3 {
+    /* Transact on the go */
+
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 600;
+    font-size: 36px;
+    line-height: 44px;
+    /* identical to box height, or 122% */
+    font-feature-settings: 'salt' on, 'liga' off;
+
+    color: #4F4F4F;
+
+
+    /* Inside auto layout */
+
+
+}
+
+.right-panel p {
+    /* Stay on top of your business with our easy-to-use app */
+
+    font-family: 'Poppins';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 160%;
+    /* or 29px */
+
+    font-feature-settings: 'salt' on, 'liga' off;
+
+    color: #4F4F4F;
+    margin-top: .3em;
+
+
+    /* Inside auto layout */
+
+
+}
+
+.right-panel button {
+    background: linear-gradient(150.58deg, rgba(92, 178, 58, 0.8) 0%, rgba(4, 128, 2, 0.8) 100%);
+    color: white;
+    border: none;
+    padding: 13px 24px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 16px;
+    margin-top: 2em;
+    transition: background-color 0.3s ease;
+}
+
+.download {
+    display: flex;
+    gap: 1em;
+    margin-top: 2em;
+}

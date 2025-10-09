@@ -1,0 +1,135 @@
+.pay-bills-section {
+    background-color: white;
+    padding: 2em 3em;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border: 1px solid red;
+    position: relative;
+    /* enables absolute positioning of circles */
+
+    /* hides excess circle edges */
+}
+
+/* --- Circles background --- */
+.pay-bills-section::before,
+.pay-bills-section::after {
+    content: "";
+    position: absolute;
+    border-radius: 50%;
+    pointer-events: none;
+}
+
+/* Filled circle */
+.pay-bills-section::before {
+    width: 500px;
+    height: 500px;
+    background: rgba(37, 167, 92, 0.39);
+    backdrop-filter: blur(34px);
+    transform: rotate(-128.93deg);
+    bottom: -30%;
+    right: 1%;
+    z-index: 0;
+}
+
+/* Outlined circle */
+.pay-bills-section::after {
+    width: 530px;
+    height: 530px;
+    border: 1px solid #5CB23A;
+    bottom: -28%;
+    right: 1%;
+    z-index: 0;
+}
+
+/* LEFT PANEL */
+.leftpanel {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+    padding-left: 1.5rem;
+    border: 1px solid black;
+    width: 35%;
+    z-index: 2;
+    /* ensures above circles */
+}
+
+/* Static gray vertical line */
+.leftpanel .line {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 6px;
+    height: 100%;
+    background-color: #e5e7eb;
+    border-radius: 4px;
+}
+
+/* The moving green indicator */
+.indicator {
+    position: absolute;
+    left: 0;
+    width: 6px;
+    background-color: #22c55e;
+    border-radius: 4px;
+    transition: all 0.35s ease;
+}
+
+/* Items */
+.item {
+    cursor: pointer;
+    padding-left: 1rem;
+    transition: color 0.3s ease;
+}
+
+.item.active h3 {
+    color: #000;
+}
+
+/* Typography */
+.leftpanel h3 {
+    font-family: "Poppins", sans-serif;
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 1.4;
+    color: #4f4f4f;
+    margin-bottom: 4px;
+}
+
+.leftpanel p {
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 1.6;
+    color: #4f4f4f;
+    margin: 0;
+}
+
+/* RIGHT PANEL */
+.rightpanel {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid blue;
+    width: 60%;
+    z-index: 2;
+    /* above background circles */
+}
+
+/* IMAGE WRAPPER */
+.image-wrapper {
+    position: relative;
+    display: inline-block;
+    z-index: 100;
+    width: 100%;
+}
+
+/* The image itself */
+.image-wrapper img {
+    height: auto;
+    display: block;
+    border-radius: 12px;
+    width: 100%;
+}
