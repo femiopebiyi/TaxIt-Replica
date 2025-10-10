@@ -5,7 +5,6 @@ import { useState } from "react";
 
 function Navbar() {
     const [isOpen, setIsOpen] = useState(false);
-
     const toggleMenu = () => setIsOpen(!isOpen);
 
     return (
@@ -17,6 +16,12 @@ function Navbar() {
             </div>
 
             <div className={`right-side ${isOpen ? "open" : ""}`}>
+                {/* ✅ These two show up in dropdown for mobile */}
+                <div className="mobile-links">
+                    <NavLink to="/">For Individual</NavLink>
+                    <NavLink to="/businesses">For Businesses</NavLink>
+                </div>
+
                 <NavLink to="#">About Us</NavLink>
                 <NavLink to="#">Contact</NavLink>
                 <span>|</span>
