@@ -18,6 +18,7 @@ function Individual() {
     return (
         <div className="Individual">
             <IndividualLanding />
+
             <PaymentSection />
 
             <PayBillsSection services={services} image={billsRightPanel} />

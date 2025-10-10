@@ -4,11 +4,7 @@
     display: flex;
     align-items: center;
     justify-content: space-between;
-    /* border: 1px solid red; */
     position: relative;
-    /* enables absolute positioning of circles */
-
-    /* hides excess circle edges */
 }
 
 /* --- Circles background --- */
@@ -49,10 +45,8 @@
     flex-direction: column;
     gap: 1.5rem;
     padding-left: 1.5rem;
-    /* border: 1px solid black; */
     width: 35%;
     z-index: 2;
-    /* ensures above circles */
 }
 
 /* Static gray vertical line */
@@ -112,10 +106,8 @@
     display: flex;
     justify-content: center;
     align-items: center;
-    /* border: 1px solid blue; */
     width: 60%;
     z-index: 2;
-    /* above background circles */
 }
 
 /* IMAGE WRAPPER */
@@ -132,4 +124,78 @@
     display: block;
     border-radius: 12px;
     width: 100%;
+}
+
+/* ✅ RESPONSIVE SECTION */
+@media (max-width: 900px) {
+    .pay-bills-section {
+        padding: 2em;
+    }
+
+    .leftpanel h3 {
+        font-size: 20px;
+    }
+
+    .leftpanel p {
+        font-size: 14px;
+    }
+
+    .pay-bills-section::before,
+    .pay-bills-section::after {
+        display: none;
+    }
+}
+
+@media (max-width: 600px) {
+    .pay-bills-section {
+        flex-direction: column;
+        padding: 1.5em;
+    }
+
+    .leftpanel {
+        width: 100%;
+        padding-left: 0.8rem;
+        margin-bottom: 2rem;
+    }
+
+    .leftpanel .line,
+    .indicator {
+        left: -10px;
+        width: 4px;
+    }
+
+    .rightpanel {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .image-wrapper {
+        width: 98vw;
+        /* ✅ 98% of screen width */
+        max-width: 98vw;
+        margin: 0 auto;
+        /* ✅ centers the image */
+    }
+
+    .image-wrapper img {
+        width: 100%;
+        height: auto;
+        border-radius: 10px;
+        object-fit: contain;
+    }
+
+    /* Adjust circles for mobile */
+    .pay-bills-section::before {
+        width: 300px;
+        height: 300px;
+        bottom: -20%;
+        right: 0;
+    }
+
+    .pay-bills-section::after {
+        width: 330px;
+        height: 330px;
+        bottom: -18%;
+        right: 0;
+    }
 }

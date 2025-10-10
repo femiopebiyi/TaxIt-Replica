@@ -186,3 +186,111 @@
 
 
 }
+
+
+/* ========================= */
+/* RESPONSIVENESS FIX START */
+/* ========================= */
+
+/* For tablets and smaller screens */
+@media (max-width: 1200px) {
+    .individual-landing {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        padding: 2rem;
+        text-align: center;
+        height: auto;
+    }
+
+    .welcome-text {
+        margin: 0 auto 2rem auto;
+    }
+
+    .welcome-text h2 {
+        font-size: 2.2rem;
+        line-height: 1.3;
+    }
+
+    .welcome-text p {
+        font-size: 1rem;
+    }
+
+    .hero-images {
+        position: relative;
+        width: 280px;
+        height: 280px;
+        margin: 0 auto;
+    }
+
+    /* Resize circles for smaller screens */
+    .circle1,
+    .circle2,
+    .circle3 {
+        width: 180px;
+        height: 180px;
+    }
+
+    .circle1 {
+        top: 0;
+        left: 0;
+    }
+
+    .circle2 {
+        top: 60px;
+        right: -40px;
+    }
+
+    .circle3 {
+        bottom: -60px;
+        left: -40px;
+    }
+
+    /* Decorative circles repositioned */
+    .decor1 {
+        top: 40px;
+        right: 40px;
+        width: 70px;
+        height: 70px;
+    }
+
+    .decor2 {
+        bottom: 10px;
+        left: 40px;
+        width: 100px;
+        height: 100px;
+    }
+
+    .decor3,
+    .decor4 {
+        display: none;
+        /* Optional to reduce clutter */
+    }
+}
+
+/* For mobile phones */
+@media (max-width: 600px) {
+    .welcome-text h2 {
+        font-size: 1.8rem;
+    }
+
+    .welcome-text p {
+        font-size: 0.9rem;
+    }
+
+    .hero-images {
+        width: 220px;
+        height: 220px;
+    }
+
+    .circle1,
+    .circle2,
+    .circle3 {
+        width: 140px;
+        height: 140px;
+    }
+}
+
+/* ========================= */
+/* RESPONSIVENESS FIX END */
+/* ========================= */

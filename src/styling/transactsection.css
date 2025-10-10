@@ -1,58 +1,42 @@
 .transact-section {
-    /* border: 1px solid blue; */
     background-color: white;
     display: flex;
-
-    padding: 0 2em 3em 4em;
     align-items: center;
     gap: 30px;
-
+    padding: 0 2em 3em 4em;
 }
 
+/* LEFT PANEL */
 .left-panel {
     background-color: #F1F1F1;
     padding: 4em 5em 0 5em;
     border-radius: 8px;
 }
 
-.right-panel h3 {
-    /* Transact on the go */
+.left-panel img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
 
+/* RIGHT PANEL */
+.right-panel h3 {
     font-family: 'Poppins';
     font-style: normal;
     font-weight: 600;
     font-size: 36px;
     line-height: 44px;
-    /* identical to box height, or 122% */
-    font-feature-settings: 'salt' on, 'liga' off;
-
     color: #4F4F4F;
-
-
-    /* Inside auto layout */
-
-
 }
 
 .right-panel p {
-    /* Stay on top of your business with our easy-to-use app */
-
     font-family: 'Poppins';
     font-style: normal;
     font-weight: 400;
     font-size: 18px;
     line-height: 160%;
-    /* or 29px */
-
-    font-feature-settings: 'salt' on, 'liga' off;
-
     color: #4F4F4F;
-    margin-top: .3em;
-
-
-    /* Inside auto layout */
-
-
+    margin-top: 0.3em;
 }
 
 .right-panel button {
@@ -72,4 +56,63 @@
     display: flex;
     gap: 1em;
     margin-top: 2em;
+}
+
+.download img {
+    width: 140px;
+    height: auto;
+    cursor: pointer;
+}
+
+/* --- RESPONSIVE DESIGN --- */
+
+/* Tablet screens (≤900px) */
+@media (max-width: 900px) {
+    .transact-section {
+        flex-direction: column-reverse;
+        align-items: center;
+        text-align: center;
+        padding: 2em 1em;
+        gap: 2em;
+    }
+
+    .left-panel {
+        padding: 2em;
+        width: 80%;
+    }
+
+    .right-panel {
+        width: 90%;
+    }
+
+    .download {
+        justify-content: center;
+    }
+}
+
+/* Mobile screens (≤600px) */
+@media (max-width: 600px) {
+    .left-panel {
+        width: 95%;
+        padding: 2em 1em;
+    }
+
+    .left-panel img {
+        width: 90%;
+        margin: 0 auto;
+        display: block;
+    }
+
+    .right-panel h3 {
+        font-size: 28px;
+        line-height: 1.3;
+    }
+
+    .right-panel p {
+        font-size: 16px;
+    }
+
+    .download img {
+        width: 120px;
+    }
 }

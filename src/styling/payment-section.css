@@ -91,3 +91,109 @@
 
 
 }
+
+.perk {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 0.8s ease-out;
+}
+
+/* When visible */
+.perk.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ========================= */
+/* RESPONSIVENESS FIX START */
+/* ========================= */
+
+/* For tablets (below 1024px) */
+@media (max-width: 1024px) {
+    .payment-section {
+        padding: 2.5em 1.5em;
+    }
+
+    .payment-section h2 {
+        font-size: 2.4rem;
+        line-height: 1.3;
+    }
+
+    .payment-section #text {
+        font-size: 1rem;
+        width: 90%;
+        margin: 1em auto;
+    }
+
+    .perks {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 2rem;
+    }
+
+    .perk {
+        width: 45%;
+        height: auto;
+        padding: 1.5em;
+        text-align: center;
+        align-items: center;
+    }
+
+    .perk img {
+        width: 70px;
+        height: 70px;
+    }
+
+    .perk h3 {
+        font-size: 20px;
+    }
+
+    .perk p {
+        font-size: 16px;
+        line-height: 1.5;
+    }
+}
+
+/* For mobile phones (below 600px) */
+@media (max-width: 600px) {
+    .payment-section {
+        padding: 2em 1em;
+    }
+
+    .payment-section h2 {
+        font-size: 1.8rem;
+    }
+
+    .payment-section #text {
+        font-size: 0.95rem;
+    }
+
+    .perks {
+        flex-direction: column;
+        align-items: center;
+        gap: 1.5rem;
+    }
+
+    .perk {
+        width: 90%;
+        height: auto;
+        padding: 1.2em;
+    }
+
+    .perk img {
+        width: 60px;
+        height: 60px;
+    }
+
+    .perk h3 {
+        font-size: 18px;
+    }
+
+    .perk p {
+        font-size: 15px;
+    }
+}
+
+/* ========================= */
+/* RESPONSIVENESS FIX END */
+/* ========================= */

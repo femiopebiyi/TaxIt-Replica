@@ -15,8 +15,6 @@ export default function BusinessLanding() {
                     <img src={businessHero} alt="Business Hero" />
                 </div>
             </div>
-
-
         </div>
     );
 }

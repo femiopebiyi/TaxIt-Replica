@@ -1,6 +1,5 @@
 .sendfundssection {
     background-color: white;
-    /* border: 1px solid blue; */
     padding: 2em 0;
 }
 
@@ -19,54 +18,87 @@
         url("../assets/icons/sendbackground.png"),
         linear-gradient(150.58deg, rgba(92, 178, 58, 0.8) 0%, rgba(4, 128, 2, 0.8) 100%);
     background-size: cover;
-    /* make the image fill the div */
     background-position: center;
     background-repeat: no-repeat;
-
-
 }
 
 .send-con h3 {
-    /* Send funds Remit taxes Buy utilities */
-
-
-
-    font-family: 'Poppins';
-    font-style: normal;
+    font-family: 'Poppins', sans-serif;
     font-weight: 400;
     font-size: 36px;
     line-height: 150%;
-    /* or 54px */
-
     color: rgba(255, 255, 255, 0.9);
-
-
 }
 
 .send-con button {
-    /* Button */
-
-    /* Auto layout */
     display: flex;
-    flex-direction: row;
     justify-content: center;
     align-items: center;
     padding: 13px 24px;
     gap: 10px;
-
-
     width: 190px;
     height: 50px;
-
-
-    /* Grey/White */
     background: #FFFFFF;
     border-radius: 10px;
     border: none;
     outline: none;
     color: #25A75C;
-    font-family: "Poppins";
+    font-family: "Poppins", sans-serif;
     font-weight: 600;
     margin-top: 2em;
+    cursor: pointer;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
 
+.send-con button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+/* ✅ Remove background image at <= 900px */
+@media (max-width: 900px) {
+    .send-con {
+        background:
+            linear-gradient(150.58deg, rgba(92, 178, 58, 0.8) 0%, rgba(4, 128, 2, 0.8) 100%);
+    }
+}
+
+/* ✅ Responsive styles */
+@media (max-width: 768px) {
+    .send-con {
+        height: 400px;
+        padding-left: 2em;
+        align-items: center;
+        text-align: center;
+    }
+
+    .send-con h3 {
+        font-size: 28px;
+        line-height: 140%;
+    }
+
+    .send-con button {
+        margin-top: 1.5em;
+    }
+}
+
+@media (max-width: 480px) {
+    .send-con {
+        height: auto;
+        padding: 3em 1.5em;
+        align-items: center;
+        text-align: center;
+        gap: 0.5em;
+    }
+
+    .send-con h3 {
+        font-size: 24px;
+        line-height: 140%;
+    }
+
+    .send-con button {
+        width: 160px;
+        height: 45px;
+        font-size: 15px;
+    }
 }

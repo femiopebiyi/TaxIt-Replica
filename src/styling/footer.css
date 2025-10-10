@@ -1,9 +1,11 @@
 .footer {
-    /* border: 1px solid red; */
     margin-top: 4em;
     display: flex;
     justify-content: space-between;
-    padding: 3em;
+    align-items: flex-start;
+    padding: 3em 5%;
+    flex-wrap: wrap;
+    gap: 2em;
 }
 
 .socials {
@@ -12,45 +14,30 @@
     margin-top: 1.5em;
 }
 
-.left-footer p {
-    /* 2015-2022 Taxaide Technologies Limited. All rights reserved */
+.left-footer img {
+    max-width: 160px;
+    height: auto;
+}
 
+.left-footer p {
     font-family: 'Poppins';
     font-style: normal;
     font-weight: 400;
     font-size: 16px;
     line-height: 24px;
-    /* identical to box height, or 150% */
-    font-feature-settings: 'salt' on, 'liga' off;
-
     color: #979797;
-
-
-
+    margin-top: 1em;
 }
 
 .middle-footer h3,
 .right-footer h3 {
     margin-bottom: 1em;
-    /* About Us */
-
-
-
     font-family: 'Poppins';
     font-style: normal;
     font-weight: 600;
     font-size: 18px;
     line-height: 22px;
-    /* identical to box height, or 122% */
-    font-feature-settings: 'salt' on, 'liga' off;
-
     color: #000E0C;
-
-
-    /* Inside auto layout */
-
-
-
 }
 
 .middle-footer {
@@ -65,8 +52,48 @@
     font-weight: 400;
     font-size: 16px;
     line-height: 24px;
-    /* identical to box height, or 150% */
-    font-feature-settings: 'salt' on, 'liga' off;
-
     color: #979797;
+}
+
+/* =============== RESPONSIVENESS =============== */
+
+/* Medium screens (below 900px) */
+@media (max-width: 900px) {
+    .footer {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 2em;
+    }
+
+    .middle-footer {
+        margin-left: 0;
+        margin-top: 2em;
+    }
+
+    .right-footer {
+        margin-top: 2em;
+    }
+
+    .left-footer img {
+        width: 140px;
+    }
+}
+
+/* Small screens (below 600px) */
+@media (max-width: 600px) {
+    .footer {
+        padding: 1.5em;
+        gap: 1.5em;
+    }
+
+    .left-footer p,
+    .middle-footer p,
+    .right-footer p {
+        font-size: 14px;
+    }
+
+    .socials img {
+        width: 22px;
+        height: 22px;
+    }
 }
